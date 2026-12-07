@@ -2,7 +2,7 @@ This is a solution to one of the Android CTF by hackerone.
 The Oauth Bypass CTF.
 Download the app From the CTF server ctf.hacker101.com.
 Decompile the app with apktool,
-Convert the sex file to jar classes with jadx or d2j or your suitable tool.
+Convert the dex file to jar classes with jadx or d2j or your suitable tool.
 Open the source code.yayy it is set.
 By installing and running the apk file.We discover that the app opens up a website in the browser with authenticat
 By clicking it takes us back to the app with an authed message.(successful).
